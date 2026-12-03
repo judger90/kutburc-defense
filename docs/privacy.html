@@ -1,42 +1,8 @@
-<!doctype html>
-<html lang="tr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1119">
-  <title>Gizlilik Bildirimi · KUTBURC Defense</title>
-  <link rel="icon" href="assets/app_icon.svg" type="image/svg+xml">
-  <style>
-    :root{color-scheme:dark;--bg:#0b1119;--panel:#111b27;--line:#263748;--text:#edf2e9;--muted:#aab9bc;--gold:#e8b86a;--teal:#70d4be}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#203329 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
-    main{width:min(820px,calc(100% - 36px));margin:0 auto;padding:38px 0 72px}a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
-    .back{font-size:.9rem;color:var(--gold)}h1{font-family:Georgia,serif;font-size:clamp(2.3rem,7vw,4rem);line-height:1.08;margin:30px 0 10px}h2{font-family:Georgia,serif;color:var(--gold);font-size:1.45rem;margin:32px 0 8px}
-    .date{color:var(--muted);font-size:.9rem}.intro,.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:24px}.intro{border-left:3px solid var(--teal)}p{margin:10px 0}ul{padding-left:22px;color:var(--muted)}.footer{border-top:1px solid var(--line);margin-top:42px;padding-top:20px;color:var(--muted);font-size:.9rem}
-  </style>
-</head>
-<body>
-  <main>
-    <a class="back" href="./">← KUTBURC Defense proje sayfası</a>
-    <h1>Gizlilik Bildirimi</h1>
-    <p class="date">Son güncelleme: 1 Aralık 2026</p>
-    <section class="intro"><strong>Kısa özet:</strong> Mevcut açık kaynak sürümü kişisel veri toplamaz veya sunucuya göndermez. Oyun ilerlemesi ve ayarlar cihazda saklanır. Reklam, analiz ve ödeme SDK'ları şu an projeye bağlı değildir.</section>
-
-    <h2>Uygulama içinde saklanan bilgiler</h2>
-    <p>Oyun; açılmış cepheleri, Salvage ve Elmas bakiyesini, kalıcı geliştirmeleri, Sonsuz Mod rekorlarını ve oyuncunun ses tercihlerini yerel olarak kaydeder. Godot kullanıcı veri alanındaki <code>user://profile.cfg</code> dosyası kullanılır. Bu kayıtlar mevcut projede çevrimiçi hesaba veya oyun sunucusuna gönderilmez.</p>
-
-    <h2>Reklamlar ve satın almalar</h2>
-    <p>Kaynak kodunda reklam ve mağaza bağlantısı için adapter noktaları bulunur, ancak mevcut sürümde canlı reklam ağı SDK'sı veya Google Play Billing bağlantısı yoktur. Bu nedenle şu an uygulamanın bu entegrasyonlar üzerinden veri aktardığı bir akış bulunmaz.</p>
-
-    <h2>Analitik ve ağ bağlantısı</h2>
-    <p>Mevcut sürümde analitik, hesap girişi, uzaktaki rekor tablosu veya oyun profili senkronizasyonu uygulanmamıştır. GitHub Pages üzerinden bu belgeyi veya proje kaynaklarını ziyaret ettiğinde, web barındırma sağlayıcısı kendi sunucu kayıtlarını işleyebilir; bu işlem oyunun yerel kayıt mekanizmasından ayrıdır.</p>
-
-    <h2>Gelecekteki sürümler</h2>
-    <p>Bir sürüme reklam, analiz, ödeme ya da çevrimiçi servis eklenirse bu bildirim güncellenmeli; ilgili sağlayıcı, aktarılan veri türleri ve tercihler açıklanmalıdır. Mağazadan indirilen sürümün gizlilik uygulamaları, dağıtım anındaki sürüm ve bağlı servisler esas alınarak değerlendirilmelidir.</p>
-
-    <h2>İletişim ve proje kaynakları</h2>
-    <p>Gizlilik bildirimiyle ilgili soru veya düzeltme talepleri için <a href="https://github.com/judger90/kutburc-defense/issues">GitHub Issues</a> üzerinden bildirim açabilirsin. Kaynak kodu, özellik kapsamı ve gereksinimler proje deposunda yayımlanır.</p>
-
-    <footer class="footer"><a href="https://github.com/judger90/kutburc-defense">Proje deposu</a> · <a href="requirements.html">Gereksinimler</a> · <a href="game-design.html">Oyun tasarımı</a></footer>
-  </main>
-</body>
-</html>
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10291e"><link rel="icon" href="assets/kutburcu-icon.png" type="image/png"><link rel="stylesheet" href="site.css">
+<title>Gizlilik Bildirimi · KUTBURCU</title></head><body><main class="document"><a class="back" href="./">← KUTBURCU ana sayfa</a><h1>Gizlilik bildirimi</h1><p>Son güncelleme: 3 Aralık 2026</p>
+<p class="note">Bu bildirim, incelenen KUTBURCU Unity proje sürümünün yerel kayıt ve satın alma özelliklerini açıklar. Yayınlanan uygulamanın yapılandırması ve bağlı servisler değiştiğinde bildirim de gözden geçirilmelidir.</p>
+<h2>Cihazda saklanan bilgiler</h2><p>Oyun ilerlemesi, odun ve elmas bakiyesi, geliştirmeler, tamamlanan cepheler, sonsuz mod skorları ve ses gibi tercihler Unity PlayerPrefs kullanılarak cihazda saklanır. Satın alma işlemlerinin tekrarlı işlenmesini önlemeye yardımcı işlem kayıtları da cihazda tutulabilir. Cihazdaki uygulama verileri silinirse yerel kayıtlar kaybolabilir.</p>
+<h2>Google Play satın almaları</h2><p>Oyun, elmas paketleri için Unity In-App Purchasing üzerinden Google Play satın alma bağlantısı içerir. Satın alma ve ödeme işlemleri Google Play tarafından yürütülür. Bu servisler işlemleri gerçekleştirmek için kendi gizlilik uygulamalarına göre bilgi işleyebilir. Paketlerin erişilebilirliği mağaza yapılandırmasına bağlıdır.</p><p><a href="https://policies.google.com/privacy">Google gizlilik politikası</a> · <a href="https://unity.com/legal/privacy-policy">Unity gizlilik politikası</a></p>
+<h2>Rekorlar ve internet</h2><p>İncelenen oyun kodunda sonsuz mod sonuçları cihazdaki yerel tabloda tutulur. Satın alma bağlantısı ve bu web sayfasını ziyaret etmek ağ bağlantısı gerektirebilir. GitHub Pages sayfayı sunarken kendi hizmet koşulları ve gizlilik uygulamaları kapsamında teknik verileri işleyebilir.</p><p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub gizlilik bildirimi</a></p>
+<h2>İletişim</h2><p>Bu bildirimle ilgili soruların için <a href="https://github.com/judger90/kutburc-defense/issues">projenin GitHub Issues sayfası</a> üzerinden iletişime geçebilirsin. Herkese açık alanda kişisel veya ödeme bilgilerini paylaşma.</p>
+<div class="links"><a href="./">Ana sayfa</a> · <a href="requirements.html">Gereksinimler</a> · <a href="game-design.html">Oyun tasarımı</a> · <a href="privacy.html">Gizlilik</a> · <a href="https://github.com/judger90/kutburc-defense">GitHub deposu</a></div></main></body></html>
