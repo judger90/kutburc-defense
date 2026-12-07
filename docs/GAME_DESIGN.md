@@ -61,7 +61,7 @@ Beş farklı siluet ve davranış kullanılır: dengeli akıncı, hızlı koşuc
 
 ## Mobil kullanım ve teknik
 
-Arayüz 1600×900 tasarım alanında yatay ölçeklenir. Dokunmatik ve fare aynı kontrolleri kullanır. GL Compatibility rendering Android uyumluluğu için kullanılır. Godot 4.x projesidir. Android APK/AAB için Godot export template, Android SDK/JDK, Gradle şablonu ve yayın imzası gerekir.
+Arayüz 1600×900 tasarım alanında yatay ölçeklenir. Dokunmatik ve fare aynı kontrolleri kullanır. GL Compatibility rendering Android uyumluluğu için kullanılır. Godot 4.x projesidir. Android APK/AAB için export template, Android SDK/JDK, Gradle şablonu ve yayın imzası gerekir.
 
 ## Gelir modeli taslağı
 
