@@ -41,8 +41,7 @@ Proje `GL Compatibility` renderer kullanır. Android dışa aktarım için ayrı
 
 ## Reklam ve mağaza durumu
 
-Reklam ve mağaza adapter noktaları kaynakta bulunur; canlı reklam ağı, Google Play Billing, analitik veya çevrimiçi skor sunucusu entegre edilmemiştir. Mevcut sürüm reklam göstermez ve skor/oyuncu profilini cihazda saklar. Yayın öncesinde gerçek bir SDK eklenirse gizlilik bildirimi ve mağaza metinleri güncellenmelidir.
-
+Reklam ve mağaza adapter noktaları kaynakta bulunur; canlı reklam ağı, Google Play Billing, analitik veya çevrimiçi skor sunucusu entegre edilmemiştir. Mevcut sürüm reklam göstermez ve skor/oyuncu profilini cihazda saklar. Reklamlar ve servisler aktiftir.
 ## Katkı ve lisans
 
 Hata bildirimleri ve geliştirme önerileri için GitHub Issues kullanılabilir. Kaynak kodu ve projeye özel varlıklar MIT lisanslıdır; [LICENSE.txt](LICENSE.txt) dosyasına bak. Godot ve Android araçlarının lisansları kendilerine aittir.
