@@ -11,21 +11,21 @@ KUTBURC Defense; Türk tarih ve coğrafyasından esinlenen haritaları bilim kur
 - Kulelerin görünüşünü, saldırı şeklini ve savaş içi efektlerini anlaşılır kılmak.
 - Tek maçlık Sefer ve tekrar oynanabilir Rastgele Sefer ile sınırsız Sonsuz Mod sağlamak.
 - Oyuncu ilerlemesi ve Sonsuz Mod kayıtlarını mevcut sürümde cihazda saklamak.
-- Android'e dışa aktarılabilen, Godot 4.x tabanlı proje sunmak.
+- Android'e dışa aktarılabilen, Unity 4.x tabanlı proje sunmak.
 
 ## 3. Hedef platform ve teknik çerçeve
 
 | Alan | Gereksinim |
 | --- | --- |
-| Oyun motoru | Godot 4.2 veya üstü; proje mobil için GL Compatibility renderer kullanır |
+| Oyun motoru | Unity; proje mobil için GL Compatibility renderer kullanır |
 | Ana platform | Android telefon ve tablet |
-| İkincil geliştirme platformu | Windows, Linux veya macOS üzerinde Godot editörü |
+| İkincil geliştirme platformu | Windows, Linux veya macOS üzerinde Unity editörü |
 | Ekran | Yatay yönelim; 1600×900 tasarım alanı, farklı ekran oranlarına ölçeklenir |
 | Girdi | Dokunma ve fare tıklaması; aynı temel etkileşimler |
 | Görsel yaklaşım | Kodla çizilmiş stilize 2D; derinlikli/3D hissi veren katmanlar |
 | Android paket biçimi | APK test için; Google Play dağıtımı için AAB dışa aktarımı hedeflenir |
 
-Android derlemesi için uygun Godot export templates, Android SDK, JDK, Gradle Android build template ve yayın imzası gerekir. Bu depoda hazır APK/AAB, imzalama anahtarı veya mağaza kimliği yer almaz.
+Android derlemesi için uygun export templates, Android SDK, JDK, Gradle Android build template ve yayın imzası gerekir. Bu depoda hazır APK/AAB, imzalama anahtarı veya mağaza kimliği yer almaz.
 
 ## 4. Oyun gereksinimleri
 
@@ -84,7 +84,7 @@ Düşmanlar hızlı, dayanıklı, koruyucu ve baş düşman gibi farklı savaş 
 
 ## 8. Kabul ölçütleri
 
-- Godot projesi `project.godot` dosyası üzerinden içe aktarılıp masaüstünde çalıştırılabilir.
+- Unity projesi `project` dosyası üzerinden içe aktarılıp masaüstünde çalıştırılabilir.
 - Her dört harita farklı arka plan, rota ve kule kurulum engelleri gösterir.
 - Sefer 16 dalgaya ulaşır; dalga arası otomatik sayaç ve erken başlatma kontrolü çalışır.
 - Rastgele Sefer harita ve zorluk seçer; Sonsuz Mod kale düşene kadar yeni dalga üretir.
@@ -96,4 +96,4 @@ Düşmanlar hızlı, dayanıklı, koruyucu ve baş düşman gibi farklı savaş 
 
 - [Oyun tasarımı](GAME_DESIGN.md)
 - [Gizlilik bildirimi](privacy.html)
-- [Godot proje rehberi](../README_TR.md)
+- [Unity proje rehberi](../README_TR.md)
